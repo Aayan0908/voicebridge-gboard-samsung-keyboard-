@@ -1,0 +1,6 @@
+{
+  "name": "VoiceBoard",
+  "description": "Gboard mod keyboard featuring custom third-party voice input engines including Whisper, Groq, custom endpoints, and system speech recognition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

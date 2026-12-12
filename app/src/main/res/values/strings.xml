@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">VoiceBoard</string>
+    <string name="ime_service_name">VoiceBoard (Gboard Mod)</string>
+    <string name="subtype_en_us">English (US)</string>
+
+    <string name="tab_setup">Setup</string>
+    <string name="tab_engines">Voice Engines</string>
+    <string name="tab_history">History</string>
+    <string name="tab_macros">Snippets</string>
+    <string name="tab_customize">Appearance</string>
+
+    <string name="history_title">Transcription History</string>
+    <string name="history_subtitle">Review, search, edit, or copy past voice inputs saved locally</string>
+    <string name="history_search_hint">Search transcriptions, engine, or language…</string>
+    <string name="history_empty_title">No transcriptions yet</string>
+    <string name="history_empty_desc">Dictate using the Setup screen or the VoiceBoard keyboard to automatically save your voice inputs on this device.</string>
+    <string name="history_no_matches_title">No matching results</string>
+    <string name="history_no_matches_desc">Try a different search term or clear your engine filter.</string>
+    <string name="history_copied">Copied to clipboard</string>
+
+    <string name="step_enable_title">1. Enable Keyboard</string>
+    <string name="step_enable_desc">Activate VoiceBoard in system keyboard settings</string>
+    <string name="step_select_title">2. Select Default</string>
+    <string name="step_select_desc">Choose VoiceBoard as your active keyboard</string>
+    <string name="step_mic_title">3. Microphone Access</string>
+    <string name="step_mic_desc">Required for voice typing and third-party STT engines</string>
+
+    <string name="btn_enable_settings">Open Settings</string>
+    <string name="btn_select_ime">Switch Keyboard</string>
+    <string name="btn_grant_mic">Grant Permission</string>
+    <string name="status_ready">Ready</string>
+    <string name="status_action_needed">Action Required</string>
+
+    <string name="sandbox_title">Live Typing Sandbox</string>
+    <string name="sandbox_hint">Tap here to test typing and voice input with your third-party engine…</string>
+
+    <string name="engine_system_name">Android System Speech</string>
+    <string name="engine_system_desc">Uses installed system speech recognizers (Google, FUTO, Sayboard, etc.)</string>
+    <string name="engine_groq_name">Groq Whisper (Ultra-Fast)</string>
+    <string name="engine_groq_desc">High-speed Whisper API running on LPUs with ~150-300ms latency</string>
+    <string name="engine_openai_name">OpenAI Whisper Cloud</string>
+    <string name="engine_openai_desc">Official OpenAI Whisper-1 cloud transcription API</string>
+    <string name="engine_custom_name">Custom Self-Hosted Server</string>
+    <string name="engine_custom_desc">Connect to local Whisper.cpp, Ollama, LocalAI, or custom REST endpoint</string>
+    <string name="engine_deepgram_name">Deepgram Nova-2</string>
+    <string name="engine_deepgram_desc">Real-time enterprise speech transcription engine</string>
+    <string name="engine_simulation_name">Offline Simulation Engine</string>
+    <string name="engine_simulation_desc">Instant local speech demo without requiring API keys or internet</string>
+</resources>
